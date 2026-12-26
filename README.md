@@ -1,81 +1,57 @@
 <div align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" width="60%" alt="Welcome"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:24465C&height=200&section=header&text=Yousef%20Moenes&fontSize=48&fontColor=E8F4F8&fontAlignY=38&desc=Cybersecurity%20%7C%20Bug%20Bounty%20%7C%20Python&descSize=17&descAlignY=59" alt="Yousef Moenes — Cybersecurity, Bug Bounty and Python"/>
 
-<h1>👋 Yousef Moenes</h1>
-<h3>🛡️ Aspiring Penetration Tester | 🔐 Cyber Security Student | 💻 Ethical Hacking Enthusiast</h3>
-
-<p>
-Focused on mastering Web Penetration Testing through hands-on labs and real-world practice.<br>
-Actively building and documenting vulnerabilities, exploitation techniques, and security concepts.
-</p>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Yousef-black?style=for-the-badge&logo=github)](https://github.com/yousefmoanes)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/yousef-moenes)
-[![Email](https://img.shields.io/badge/Email-Contact-0072C6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yousef.moanes@gmail.com)
-
-![Profile Views](https://komarev.com/ghpvc/?username=yourusername&style=flat&color=orange&label=PROFILE+VIEWS)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yousef-moenes-01a529307/)
+[![Email](https://img.shields.io/badge/Email-Contact-344054?style=flat-square&logo=gmail&logoColor=white)](mailto:yousef.moanes@gmail.com)
+[![HackerOne](https://img.shields.io/badge/HackerOne-Bug%20Bounty-242424?style=flat-square)](https://www.hackerone.com/)
+[![YesWeHack](https://img.shields.io/badge/YesWeHack-Bug%20Bounty-6236FF?style=flat-square)](https://www.yeswehack.com/)
 
 </div>
 
----
+## About me
 
-### 🧰 Tech Focus
+I'm Yousef, a cybersecurity enthusiast focused on web application security, bug bounty hunting, and building security tools with Python. I currently participate in bug bounty programs on **HackerOne** and **YesWeHack**, working within each program's authorized scope.
 
-#### 🔐 Cyber Security
-- Web Penetration Testing (OWASP Top 10)
-- Network Fundamentals (CCNA)
-- Basic Exploitation Techniques
+I've studied the vulnerability topics in **PortSwigger Web Security Academy** and continue to develop my skills through hands-on practice. I enjoy understanding the root causes of vulnerabilities, validating findings, and learning how to prevent them.
 
-#### 💻 Programming
-- Python (Automation & Scripting)
-- JavaScript (Web Understanding)
+I'm also interested in AI engineering, particularly agent orchestration, retrieval-augmented generation (RAG), and secure automation.
 
-#### 🖥️ Systems
-- Linux (Daily Usage & Security Tools)
+## Featured project
 
----
+### [WebStrike](https://github.com/yousefmoanes/webstrike)
 
-### 🚀 Projects & Writeups
+An **alpha-stage workspace for authorized web security assessments**. WebStrike brings target scoping, assessment jobs, evidence, findings, and reporting into a single dashboard.
 
-- 🔍 XSS Vulnerability Labs (Writeups & Exploitation)
-- 💉 SQL Injection Practice Labs
-- 🛠️ Custom Python Recon Tools
-- 🌐 Web Security Labs (DVWA / Juice Shop)
+- **Backend** — Python and FastAPI
+- **Frontend** — React and TypeScript
+- **Workflow** — Scope validation, request history, evidence handling, and report exports
 
-> All labs are documented with detailed explanations, exploitation steps, and mitigation techniques.
+[Explore WebStrike](https://github.com/yousefmoanes/webstrike) · [Architecture and limitations](https://github.com/yousefmoanes/webstrike/blob/main/ARCHITECTURE.md)
 
----
+## Technical skills
 
-### 📚 Currently Learning
+| Area | Technologies and topics |
+| --- | --- |
+| Programming | Python, Java (OOP and data structures), Dart, R, PHP |
+| Web & mobile | HTML, CSS, JavaScript, Flutter |
+| Cybersecurity | Web security, ethical hacking, network security, social engineering, cryptography, OS security, Kali Linux, blockchain security |
+| Networking | Network fundamentals, CCNA and Linux+ topics |
+| Cloud | Cloud computing, AWS |
+| AI & data | Artificial intelligence, data science, prompt engineering |
+| Databases & systems | SQL, database design, operating systems, Linux |
 
-- Advanced Web Exploitation
-- Burp Suite (Deep Usage)
-- Bug Bounty Hunting
-- Real-world Attack Scenarios
+## Security practice
 
----
+- Web application vulnerability research and authorized bug bounty testing
+- PortSwigger Web Security Academy vulnerability study
+- Burp Suite and web security labs
+- Security documentation and remediation research
 
-### 🎯 Goals
+## Collaboration
 
-- Become a professional Penetration Tester  
-- Participate in Bug Bounty Programs  
-- Build advanced security tools  
-- Work in Cyber Security field  
+I value critical thinking, patience, teamwork, leadership, and staying focused under pressure. I'm open to discussing cybersecurity, Python automation, and AI engineering.
 
----
+[Connect on LinkedIn](https://www.linkedin.com/in/yousef-moenes-01a529307/) · [Email me](mailto:yousef.moanes@gmail.com)
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight&hide_border=true" width="48%"/>
-</p>
-
----
-
-### 📬 Contact Me
-
-Open to collaboration, learning, and cyber security discussions 🔥
-
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:24465C&height=90&section=footer" alt=""/>
